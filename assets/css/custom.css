@@ -5,3 +5,11 @@
     transition: none !important;
   }
 }
+
+h3#page-title.page__title{
+  display: none !important;
+}
+
+h3.archive__subtitle{
+  display: none !important;
+}
