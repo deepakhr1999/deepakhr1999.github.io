@@ -3,6 +3,8 @@ permalink: /about/
 title: "About"
 ---
 
-Tempor velit sint sunt ipsum tempor enim ad qui ullamco. Est dolore anim ad velit duis dolore minim sunt aliquip amet commodo labore. Ut eu pariatur aute ea aute excepteur laborum. Esse ea esse excepteur minim mollit qui cillum excepteur ex dolore magna. Labore deserunt fugiat incididunt incididunt sint ea. Consequat dolore aute laboris quis proident quis non et est consectetur ex eiusmod sit culpa.
+I am a passionate RL researcher pursuing my Master of Science in Computer Science at Columbia University, focusing on reinforcement learning (RL) and artificial intelligence (AI). My background includes a B.Tech in Computer Science from IIT Dharwad, where I graduated with a GPA of 9.22/10.
 
-Cupidatat ea do et in excepteur in. Ad nostrud ut est esse eu duis ea sunt eiusmod. Aliquip tempor veniam sint elit fugiat. Velit incididunt laboris amet incididunt labore dolore irure velit excepteur commodo deserunt laborum. Consectetur eu fugiat veniam veniam Lorem labore magna eiusmod. Ea occaecat reprehenderit pariatur consectetur minim labore ut aliquip.
+Over the past few years, I've gained hands-on experience in academic and industry settings. At the Indian Institute of Science, I contributed to developing the SF-REINFORCE algorithm and created scalable environments for benchmarking RL algorithms. My time at MakeMyTrip involved deploying neural contextual bandits and large neural networks for personalized hotel recommendations, resulting in significant lifts in conversion rates.
+
+I am enthusiastic about leveraging my reinforcement learning and machine learning skills to contribute to impactful projects and drive advancements in safe and interpretable AI for humanity. I am open to collaboration and new opportunities that align with my interests and career goals.
